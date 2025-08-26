@@ -1,0 +1,46 @@
+# Testing Dependencies
+# Core testing framework
+pytest>=7.0.0
+pytest-asyncio>=0.21.0
+pytest-cov>=4.0.0
+pytest-mock>=3.10.0
+pytest-timeout>=2.1.0
+pytest-xdist>=3.0.0  # For parallel test execution
+
+# HTTP testing
+requests>=2.28.0
+httpx>=0.24.0
+
+# Database testing
+pytest-postgresql>=4.1.0  # For PostgreSQL testing
+sqlalchemy-utils>=0.38.0  # Database utilities
+
+# Performance and load testing
+pytest-benchmark>=4.0.0
+locust>=2.0.0  # For advanced load testing
+
+# Mocking and fixtures
+factory-boy>=3.2.0  # For creating test data
+freezegun>=1.2.0  # For mocking time
+responses>=0.22.0  # For mocking HTTP requests
+
+# Code quality and security testing
+bandit>=1.7.0  # Security testing
+safety>=2.3.0  # Dependency vulnerability checking
+
+# Test reporting and coverage
+coverage>=7.0.0
+pytest-html>=3.1.0  # HTML test reports
+pytest-json-report>=1.5.0  # JSON test reports
+
+# Development and debugging
+pytest-pdb>=0.2.0  # PDB integration
+pytest-sugar>=0.9.0  # Better test output formatting
+
+# Async testing support
+anyio>=3.6.0
+trio>=0.20.0
+
+# Additional utilities
+psutil>=5.9.0  # System monitoring in tests
+memory-profiler>=0.60.0  # Memory profiling

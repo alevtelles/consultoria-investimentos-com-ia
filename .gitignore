@@ -1,0 +1,274 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+.ENV
+.env.local
+.env.development
+.env.production
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.fleet/
+.sublime-workspace
+.sublime-project
+
+# Development tools
+.pre-commit-config.yaml
+.ruff_cache/
+.black
+.isort.cfg
+.flake8
+.bandit
+.safety
+
+# Testing
+.coverage
+.pytest_cache/
+.tox/
+.nox/
+.hypothesis/
+htmlcov/
+coverage.xml
+*.cover
+*.py,cover
+.coverage.*
+nosetests.xml
+test-results/
+test-output/
+integration_validation_report.json
+pytest_html_report.html
+assets/
+.cache/
+test_reports/
+
+# Database
+*.db
+*.sqlite3
+*.sqlite
+*.db-journal
+*.db-wal
+*.db-shm
+instance/
+migrations/versions/*
+!migrations/versions/.gitkeep
+alembic/versions/__pycache__/
+database.log
+pgdata/
+
+# Environment Files
+.env
+.env.*
+!.env.example
+!.env.production.template
+env_vars.sh
+secrets/
+
+# Logs
+logs/
+*.log
+*.pid
+*.seed
+*.pid.lock
+log/
+
+# FastAPI/Uvicorn specific
+uvicorn.pid
+gunicorn.pid
+access.log
+error.log
+fastapi.log
+
+# Docker
+docker-compose.override.yml
+.dockerignore
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# poetry
+poetry.lock
+
+# pdm
+.pdm.toml
+.pdm-python
+.pdm-build/
+
+# PEP 582
+__pypackages__/
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.spyderproject
+.spyproject
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# Application specific
+uploads/
+temp/
+tmp/
+cache/
+static/admin/
+static/CACHE/
+media/
+data/
+*.bak
+*.backup
+*.old
+*.orig
+
+# AI/ML specific
+models/
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.onnx
+checkpoints/
+wandb/
+mlruns/
+tensorboard_logs/
+*.tfevents.*
+
+# Security
+*.key
+*.crt
+*.pem
+*.p12
+*.pfx
+credentials.json
+service-account.json
+
+# Performance profiling
+*.prof
+*.lprof
+profile_output/
+
+# Documentation build
+docs/_build/
+docs/.doctrees/
+
+# Package managers
+node_modules/
+bower_components/
+
+# Output files
+output/
+results/
+reports/
+
+# Monitoring and metrics
+prometheus_data/
+grafana_data/
+monitoring/
+metrics/
+
+# Backup and archive files
+*.sql
+*.dump
+*.backup
+*.archive
+backup/
+backups/
+
+# Temporary files
+*.tmp
+*.temp
+~$*
